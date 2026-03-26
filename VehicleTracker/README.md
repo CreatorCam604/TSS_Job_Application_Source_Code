@@ -37,5 +37,4 @@ VehicleTracker/
 
 ## Author
 
-Cameron Brighton — Junior Java Developer
-github.com/CreatorCam604
+Cameron Brighton — Full Stack Developer
